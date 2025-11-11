@@ -4,7 +4,7 @@
 
 ## [📚 컨벤션](https://www.notion.so/2a773873401a80ee8e4bd195ea5c86a7)
 
-## [📈 Progress](./Progress.md)
+## [📈 Progress](./Progress)
 <details>
     <summary>데일리 스크럼 </summary>
 
