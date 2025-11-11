@@ -1,4 +1,4 @@
-## [🏠 Home](./Home.md)
+## [🏠 Home](./Home)
 
 ## [📄 작업명세서](https://www.notion.so/2a773873401a806ea6b6c4d2d3fbe378)
 
